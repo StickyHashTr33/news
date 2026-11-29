@@ -5,8 +5,16 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:16:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:14:09 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[SAPD] Burglary Vehicle — 1600 NOGALITOS ST (CENTRAL)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1609031</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1609031</guid>
+      <description>[SAPD Calls for Service] Keyword: Burglary Vehicle — Incident #SAPD-2026-1609031 | CENTRAL Division | 11/28/2026 10:50:15 PM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>11/28/2026 10:50:15 PM</pubDate>
+    </item>
     <item>
       <title>[SAPD] Assault — 700 W MAYFIELD BLVD (SOUTH)</title>
       <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1607841</link>
@@ -802,14 +810,6 @@ The post Finally Released, State Maternal Mortality Report Raises More Concerns 
       <description>[Open Source Software] Keyword: FOSS — &quot;Jurassic Park&quot; gave us a mosquito in amber, dinosaur DNA and a fantastic argument against opening a theme park. No mosquitoes were needed for this recent discovery, because the dinosaur fossil preserved its own bloody evidence of a land before time.</description>
       <category>Open Source Software</category>
       <pubDate>Tue, 24 Nov 2026 12:40:06 EST</pubDate>
-    </item>
-    <item>
-      <title>‘I wish I could live longer to admire it’: WWII veteran celebrates 100th birthday with surprise party</title>
-      <link>https://sanantonioreport.org/san-antonio-wwii-veteran-celebrates-100th-birthday-surprise-party/</link>
-      <guid>https://sanantonioreport.org/san-antonio-wwii-veteran-celebrates-100th-birthday-surprise-party/</guid>
-      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — 'I wish I could live longer to admire it': WWII veteran celebrates 100th birthday with surprise party&amp;#8216;I wish I could live longer to admire it&amp;#8217;: WWII veteran celebrates 100th birthday with surprise party was first posted on November 24, 2026 at 5:00 am.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contact me at hello@</description>
-      <category>Texas &amp; San Antonio Local</category>
-      <pubDate>Tue, 24 Nov 2026 11:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
