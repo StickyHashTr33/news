@@ -5,8 +5,24 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:26:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:49:23 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[SAPD] Burglary in Progress — 5500 S NEW BRAUNFELS AVE (SOUTH)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1643945</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1643945</guid>
+      <description>[SAPD Calls for Service] Keyword: Burglary in Progress — Incident #SAPD-2026-1643945 | SOUTH Division | 12/6/2026 3:38:46 AM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/6/2026 3:38:46 AM</pubDate>
+    </item>
+    <item>
+      <title>I let an AI agent organise my life and it became weirdly protective of me</title>
+      <link>https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid>https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <description>[AI &amp; Automation] Keyword: AI agent — Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.</description>
+      <category>AI &amp; Automation</category>
+      <pubDate>Sun, 06 Dec 2026 00:28:18 GMT</pubDate>
+    </item>
     <item>
       <title>[SAPD] Missing Person - Endangered — 4900 WOODSTONE (PRUE)</title>
       <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1642101</link>
@@ -799,23 +815,6 @@ content-management system (CMS), offers a compromise: a simple way to</descripti
       <description>[AI &amp; Automation] Keyword: AI agent — Borderlands 3 players helped train AI agents to make sense of bacterial DNA sequences</description>
       <category>AI &amp; Automation</category>
       <pubDate>Wed, 02 Dec 2026 17:34:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Methodist continues southward push by opening a new ER in the Lackland area</title>
-      <link>https://sanantonioreport.org/methodist-new-er-lackland/</link>
-      <guid>https://sanantonioreport.org/methodist-new-er-lackland/</guid>
-      <description>[Cannabis, Hemp &amp; Drug Policy] Keyword: THCA — Methodist Healthcare System's 13th freestanding ER in San Antonio is planned on Loop 410, near Medina Base Road and Lackland Air Force Base.Methodist continues southward push by opening a new ER in the Lackland area was first posted on December 2, 2026 at 3:23 pm.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contact me at hello@</description>
-      <category>Cannabis, Hemp &amp; Drug Policy</category>
-      <pubDate>Wed, 02 Dec 2026 21:23:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Democrats Demand Answers From Oz After Delay in $50B Rural Health Awards</title>
-      <link>https://dailyyonder.com/democrats-demand-answers-from-oz-after-delay-in-50b-rural-health-awards/2026/12/02/</link>
-      <guid>https://dailyyonder.com/democrats-demand-answers-from-oz-after-delay-in-50b-rural-health-awards/2026/12/02/</guid>
-      <description>[Cannabis, Hemp &amp; Drug Policy] Keyword: THCA — This story was originally published by KFF Health News. Congressional Democrats are demanding answers and more transparency from the Trump administration after a nine-day delay of annual awards from a $50 billion fund meant to improve healthcare for rural Americans. Saying rural care is “in an acute state of crisis,” 18 members of Congress sent [&amp;#8230;]
-The post Democrats Demand Answers From Oz After Delay in $50B Rural Health Awards appeared first on The Daily Yonder.</description>
-      <category>Cannabis, Hemp &amp; Drug Policy</category>
-      <pubDate>Wed, 02 Dec 2026 10:57:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
