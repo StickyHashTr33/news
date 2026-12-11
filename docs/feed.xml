@@ -5,8 +5,158 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:14:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:06:04 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI uncovers hidden Ozempic side effects in 400,000 Reddit posts</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261209015451.htm</link>
+      <guid>https://www.sciencedaily.com/releases/2026/12/261209015451.htm</guid>
+      <description>[Science &amp; Research] Keyword: clinical trial — Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills, hot flashes, and other symptoms that may be underrepresented in clinical trials and official safety documents. Fatigue was also surprisingly common, ranking as the second most frequently reported complaint.</description>
+      <category>Science &amp; Research</category>
+      <pubDate>Wed, 09 Dec 2026 20:15:44 EST</pubDate>
+    </item>
+    <item>
+      <title>The next big weight-loss drug is already raising unexpected safety questions</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261209060250.htm</link>
+      <guid>https://www.sciencedaily.com/releases/2026/12/261209060250.htm</guid>
+      <description>[Science &amp; Research] Keyword: clinical trial — Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and comments, uncovering a surprising pattern of reported symptoms that differs from findings in clinical trials.</description>
+      <category>Science &amp; Research</category>
+      <pubDate>Wed, 09 Dec 2026 23:49:17 EST</pubDate>
+    </item>
+    <item>
+      <title>Irrigating green spaces and saving drinking water</title>
+      <link>https://phys.org/news/2026-12-irrigating-green-spaces.html</link>
+      <guid>https://phys.org/news/2026-12-irrigating-green-spaces.html</guid>
+      <description>[Climate &amp; Environment] Keyword: climate change — Increasing the amount of green space in towns and cities is firmly enshrined in the Austrian Strategy for Adaptation to Climate Change. More trees and shrubs are intended to provide shade and, like flower beds, green roofs and green facades, to cool the air through evaporation while retaining water during heavy rainfall. At the same time, more urban greenery increases the demand for water, which has so far been met mainly with drinking water.</description>
+      <category>Climate &amp; Environment</category>
+      <pubDate>Thu, 10 Dec 2026 22:40:01 EST</pubDate>
+    </item>
+    <item>
+      <title>Peatland Drainage Has Been a Major Contributor to Climate Change Since 1800</title>
+      <link>https://insideclimatenews.org/news/10122026/peatland-drainage-global-warming/</link>
+      <guid>https://insideclimatenews.org/news/10122026/peatland-drainage-global-warming/</guid>
+      <description>[Climate &amp; Environment] Keyword: climate change — Thomas Biebighauser was in the seventh grade when he fell in love with wetlands. Soon after, he became obsessed with how they’re drained. Biking through the Minnesotan countryside in the 1960s, he would see sodden, waterlogged landscapes, home to endangered birds, mammals and amphibians, disappearing to make way for farmland.&amp;#160; “Growing up in Minnesota, everywhere [&amp;#8230;]</description>
+      <category>Climate &amp; Environment</category>
+      <pubDate>Thu, 10 Dec 2026 09:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pikas could disappear from Rocky Mountain National Park this century</title>
+      <link>https://theconversation.com/pikas-could-disappear-from-rocky-mountain-national-park-this-century-271190</link>
+      <guid>https://theconversation.com/pikas-could-disappear-from-rocky-mountain-national-park-this-century-271190</guid>
+      <description>[Climate &amp; Environment] Keyword: climate change — American pikas are predicted to disappear from some regions due to climate change effects. But the species may weather these effects in other regions.</description>
+      <category>Climate &amp; Environment</category>
+      <pubDate>2026-12-10T13:33:18Z</pubDate>
+    </item>
+    <item>
+      <title>The Green Food Transition Can Make Food Safer</title>
+      <link>https://www.ipsnews.net/2026/12/the-green-food-transition-can-make-food-safer/</link>
+      <guid>https://www.ipsnews.net/2026/12/the-green-food-transition-can-make-food-safer/</guid>
+      <description>[Climate &amp; Environment] Keyword: climate change — When we talk about climate change and food, the conversation often turns to how agriculture can adapt: how farmers can use water more efficiently, how crops can withstand changing conditions and how agrifood systems can become more resilient while reducing their environmental footprint. This transformation offers another important opportunity. As we rethink how food is [&amp;#8230;]</description>
+      <category>Climate &amp; Environment</category>
+      <pubDate>Thu, 10 Dec 2026 12:09:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>The once-unthinkable idea gaining traction in college sports: collective bargaining</title>
+      <link>https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa</link>
+      <guid>https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa</guid>
+      <description>[Worker Cooperatives &amp; Solidarity Economy] Keyword: collective bargaining — The idea of unionizing college athletes has long been dismissed as impractical. But as Congress debates a reform bill, one men's basketball team has put collective bargaining in the spotlight.</description>
+      <category>Worker Cooperatives &amp; Solidarity Economy</category>
+      <pubDate>Thu, 10 Dec 2026 12:26:38 -0500</pubDate>
+    </item>
+    <item>
+      <title>[$] Progress in the slow removal of high memory</title>
+      <link>https://lwn.net/Articles/1111617/</link>
+      <guid>https://lwn.net/Articles/1111617/</guid>
+      <description>[Open Source Software] Keyword: Linux kernel — The Linux kernel has evolved considerably over the years, a process that
+often requires moving beyond core architectural decisions that no longer
+make sense.  Doing so can take a long time; the removal of the big kernel lock required a
+focused effort over many years.  The high-memory abstraction is another
+aspect of the kernel's design that reflects an earlier era; on current
+systems, it adds considerable complexity without bringing any benefits.
+Removing high memory will be a multi-year task, b</description>
+      <category>Open Source Software</category>
+      <pubDate>Thu, 10 Dec 2026 15:17:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trump White House secretly rewrote the DOJ’s cover-up memo</title>
+      <link>https://www.alternet.org/trump-epstein-files-2678687239/</link>
+      <guid>https://www.alternet.org/trump-epstein-files-2678687239/</guid>
+      <description>[Government Accountability] Keyword: FOIA — The Daily Beast's Substack PunchUp reported Thursday that the White House helped rewrite the Justice Department's July 2025 announcement on the Jeffrey Epstein files. FBI emails obtained through a FOIA request show heavy involvement in the rewrite. That announcement claimed investigators found no incriminating client list and that there would be no further disclosures. On June 24, deputy FBI Director Dan Bongino told his boss Kash Patel it was &quot;absolutely not an accurate representation&quot; of the b</description>
+      <category>Government Accountability</category>
+      <pubDate>Thu, 10 Dec 2026 19:34:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Baby Is One NAZA: The True Face Of Evil</title>
+      <link>https://www.commondreams.org/further/a-baby-is-one-naza-the-true-face-of-evil</link>
+      <guid>https://www.commondreams.org/further/a-baby-is-one-naza-the-true-face-of-evil</guid>
+      <description>[Housing &amp; Gentrification] Keyword: displacement — The humanitarian cataclysm in Gaza drags on, a &quot;compounded genocide&quot; wherein, amidst mass displacement, obdurate blockades and merciless weather, babies die of cold, toddlers drown in puddles, tents flood, bombs fall, and there's not enough of anything to sustain a suffering people. Into this abyss comes the film NAZA, with its &quot;window into systems of  mass killing&quot; and their collateral damage - up to 500 deaths per target - because &quot;whatever we do, they deserve it.&quot; Fact: &quot;Every living human be</description>
+      <category>Housing &amp; Gentrification</category>
+      <pubDate>Thu, 10 Dec 2026 23:19:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Canadian Security Giant Cashing In on ICE Has a Growing Protest Problem in Texas</title>
+      <link>https://deceleration.news/gardaworld-ice-protest-texas/</link>
+      <guid>https://deceleration.news/gardaworld-ice-protest-texas/</guid>
+      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — GardaWorld has billions riding on Trump's deportation machine. From San Antonio to Montreal, organizers are working to make those contracts a liability.</description>
+      <category>Texas &amp; San Antonio Local</category>
+      <pubDate>Thu, 10 Dec 2026 18:32:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>San Antonio joins ‘Peace Pole’ movement with art installation at the Witte Museum</title>
+      <link>https://sanantonioreport.org/san-antonio-peace-pole-movement-art-installation-witte-museum/</link>
+      <guid>https://sanantonioreport.org/san-antonio-peace-pole-movement-art-installation-witte-museum/</guid>
+      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — There's over 250,000 peace poles across the world. San Antonio's reads &quot;May Peace Prevail on Earth&quot; in four different languages.San Antonio joins &amp;#8216;Peace Pole&amp;#8217; movement with art installation at the Witte Museum was first posted on December 10, 2026 at 5:00 am.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contact me at</description>
+      <category>Texas &amp; San Antonio Local</category>
+      <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Judson ISD board looks for a new superintendent</title>
+      <link>https://sanantonioreport.org/judson-isd-board-superintendent-milton-fields-san-antonio/</link>
+      <guid>https://sanantonioreport.org/judson-isd-board-superintendent-milton-fields-san-antonio/</guid>
+      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — After putting the superintendent on leave in January, Judson ISD has gone without a permanent leader almost a year. Judson ISD board looks for a new superintendent was first posted on December 10, 2026 at 1:11 pm.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contact me at hello@rivardreport.com</description>
+      <category>Texas &amp; San Antonio Local</category>
+      <pubDate>Thu, 10 Dec 2026 19:11:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>The first new elevated ramp at busy I-35 intersection is about to open</title>
+      <link>https://sanantonioreport.org/the-first-new-elevated-ramp-at-busy-i-35-intersection-is-about-to-open/</link>
+      <guid>https://sanantonioreport.org/the-first-new-elevated-ramp-at-busy-i-35-intersection-is-about-to-open/</guid>
+      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — TxDOT said opening up the new lane is a meaningful milestone for the $3.5 billion Interstate 35 Northeast Expansion (NEX) project.The first new elevated ramp at busy I-35 intersection is about to open was first posted on December 10, 2026 at 4:05 pm.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contact me at hello@rivardreport.c</description>
+      <category>Texas &amp; San Antonio Local</category>
+      <pubDate>Thu, 10 Dec 2026 22:05:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Who makes the best tamales? Tamaleros to compete in annual festival at Pullman Market.</title>
+      <link>https://sanantonioreport.org/tamaleros-pearl-tamale-festival-pullman-market-san-antonio/</link>
+      <guid>https://sanantonioreport.org/tamaleros-pearl-tamale-festival-pullman-market-san-antonio/</guid>
+      <description>[AI &amp; Automation] Keyword: LLM — Will Delia's take the win? Your chance to vote on the best tasting tamales will be at the free Tamale Festival at Pullman Market on Saturday.Who makes the best tamales? Tamaleros to compete in annual festival at Pullman Market. was first posted on December 10, 2026 at 10:00 am.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contac</description>
+      <category>AI &amp; Automation</category>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Frontier AI agents keep mum about past indiscretions</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839</link>
+      <guid>https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839</guid>
+      <description>[AI &amp; Automation] Keyword: AI agent — Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs</description>
+      <category>AI &amp; Automation</category>
+      <pubDate>Thu, 10 Dec 2026 16:35:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Government investigating breach appearing to expose royals and ex-PMs' passports</title>
+      <link>https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid>https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <description>[Cybersecurity] Keyword: security researcher — The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.</description>
+      <category>Cybersecurity</category>
+      <pubDate>Fri, 11 Dec 2026 03:02:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>A Federal Ban May Shut Down the “Wild West” of Colorado’s Lucrative Hemp Industry</title>
+      <link>https://www.propublica.org/article/colorado-marijuana-hemp-worker-safety-federal-ban</link>
+      <guid>https://www.propublica.org/article/colorado-marijuana-hemp-worker-safety-federal-ban</guid>
+      <description>[Cannabis, Hemp &amp; Drug Policy] Keyword: hemp industry — The post A Federal Ban May Shut Down the “Wild West” of Colorado’s Lucrative Hemp Industry appeared first on ProPublica.</description>
+      <category>Cannabis, Hemp &amp; Drug Policy</category>
+      <pubDate>Thu, 10 Dec 2026 16:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>King penguin genome offers insights into wildlife adaptation to climate change</title>
       <link>https://phys.org/news/2026-12-king-penguin-genome-insights-wildlife.html</link>
@@ -686,151 +836,6 @@ beginning in&amp;#160;2027, supp</description>
       <description>[Diabetes &amp; Kidney Disease] Keyword: blood sugar — Researchers have uncovered a previously unknown pathway that allows muscles to absorb glucose from the bloodstream without insulin, shedding new light on a decades-old mystery. The discovery is particularly promising because skeletal muscles have an enormous capacity to regulate blood sugar.</description>
       <category>Diabetes &amp; Kidney Disease</category>
       <pubDate>Sun, 06 Dec 2026 11:54:56 EST</pubDate>
-    </item>
-    <item>
-      <title>Diabetes study reveals the hidden cost of keeping blood sugar too steady</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261203012936.htm</link>
-      <guid>https://www.sciencedaily.com/releases/2026/12/261203012936.htm</guid>
-      <description>[Diabetes &amp; Kidney Disease] Keyword: blood sugar — People with diabetes may enjoy a better quality of life when they allow for some natural blood sugar fluctuations while maintaining healthy glucose levels. Researchers suggest that the pressure to achieve perfectly stable blood sugar could create unnecessary stress and limit everyday enjoyment.</description>
-      <category>Diabetes &amp; Kidney Disease</category>
-      <pubDate>Mon, 07 Dec 2026 03:48:28 EST</pubDate>
-    </item>
-    <item>
-      <title>DOJ reassigns antitrust lawyers to deal with surge of habeas corpus petitions</title>
-      <link>https://www.alternet.org/trump-is-2678651567/</link>
-      <guid>https://www.alternet.org/trump-is-2678651567/</guid>
-      <description>[Immigration &amp; Border] Keyword: immigration detention — President Donald Trump's Justice Department is facing so many habeas petitions challenging immigration detentions, they are reassigning attorneys to deal with the overwhelming influx.&quot;Justice Department lawyers in the antitrust division are the first being re-assigned to US attorneys' offices to deal with the 'surge' of habeas litigation, per a memo from Stanley Woodward I just saw,&quot; Semafor's Ashley Gold posted on X on Monday.The report said, &quot;Last month, the DOJ directed attorneys from civil l</description>
-      <category>Immigration &amp; Border</category>
-      <pubDate>Mon, 07 Dec 2026 19:33:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians</title>
-      <link>https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents</link>
-      <guid>https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents</guid>
-      <description>[Housing &amp; Gentrification] Keyword: displacement — Hundreds of thousands affected as local authorities declare more than 1,000 camps disaster areasGaza has been hit by the most severe weather yet this winter, with high winds and heavy rain flooding or damaging the homes of hundreds of thousands of displaced Palestinians.Local authorities have declared more than 1,000 displacement sites disaster areas, with at least 103,600 tents flooded or damaged in recent days. Continue reading...</description>
-      <category>Housing &amp; Gentrification</category>
-      <pubDate>Mon, 07 Dec 2026 18:07:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>How an all-boys public school on San Antonio’s East Side became a top-scoring group on the SAT</title>
-      <link>https://sanantonioreport.org/all-boys-public-school-san-antonio-eastside-sat-scores/</link>
-      <guid>https://sanantonioreport.org/all-boys-public-school-san-antonio-eastside-sat-scores/</guid>
-      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — On average, Young Men’s Leadership Academy outscored SAISD and Texas on the SAT, a nationally recognized college admissions test.How an all-boys public school on San Antonio&amp;#8217;s East Side became a top-scoring group on the SAT was first posted on December 7, 2026 at 5:00 am.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contac</description>
-      <category>Texas &amp; San Antonio Local</category>
-      <pubDate>Mon, 07 Dec 2026 11:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Man shot by ICE officer in San Antonio is now in fair condition. LULAC says family denied access.</title>
-      <link>https://sanantonioreport.org/man-shot-by-ice-san-antonio-now-fair-condition-family-visit-prevented/</link>
-      <guid>https://sanantonioreport.org/man-shot-by-ice-san-antonio-now-fair-condition-family-visit-prevented/</guid>
-      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — But federal immigration authorities are allegedly preventing his family and attorney from visiting him at the hospital.Man shot by ICE officer in San Antonio is now in fair condition. LULAC says family denied access. was first posted on December 7, 2026 at 2:28 pm.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contact me at hello</description>
-      <category>Texas &amp; San Antonio Local</category>
-      <pubDate>Mon, 07 Dec 2026 20:28:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Headlines for December  7, 2026</title>
-      <link>http://www.democracynow.org/2026/12/7/headlines</link>
-      <guid>http://www.democracynow.org/2026/12/7/headlines</guid>
-      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — Former Army Chief Eisenkot Set to Replace Israeli Prime Minister Netanyahu, Israeli Military Kills Head of Hamas&amp;#8217;s Armed Wing in Gaza, U.S. Army Executes Fort Hood Shooter by Firing Squad Over the Weekend, Former National Security Adviser Bolton Sentenced to Six Months in Federal Prison, Iran Says Five Tankers Caught Fire in Strait of Hormuz After Hitting Mines, ICE Agent Shoots Immigrant from Honduras in San Antonio, Texas, Homeland Security Agents Raid Home of Immigration Rights Advocate</description>
-      <category>Texas &amp; San Antonio Local</category>
-      <pubDate>Mon, 07 Dec 2026 08:00:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>ICE Agent in San Antonio, TX, Shoots Immigrant José Marcos Izaguirre in the Back, Now Hospitalized</title>
-      <link>http://www.democracynow.org/2026/12/7/san_antonio_ice_shooting</link>
-      <guid>http://www.democracynow.org/2026/12/7/san_antonio_ice_shooting</guid>
-      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — A 48-year-old Honduran immigrant remains hospitalized after a federal immigration officer shot him in San Antonio, Texas, on Friday. José Marcos Izaguirre was shot outside a shopping center on the city&amp;#8217;s North Side after ICE agents pursued him, according to eyewitnesses. Video of the encounter shows Izaguirre bleeding out on the ground after the shooting while ICE agents mill about seemingly without offering aid.
-The shooting is the latest in a series of violent ICE encounters in Texas, in</description>
-      <category>Texas &amp; San Antonio Local</category>
-      <pubDate>Mon, 07 Dec 2026 08:29:58 -0500</pubDate>
-    </item>
-    <item>
-      <title>Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents</title>
-      <link>https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650</link>
-      <guid>https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650</guid>
-      <description>[AI &amp; Automation] Keyword: AI agent — SPONSORED FEATURE:  When AI moves from recommending actions to taking them, observability data must also evolve</description>
-      <category>AI &amp; Automation</category>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120</link>
-      <guid>https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120</guid>
-      <description>[AI &amp; Automation] Keyword: LLM — Plus a new LLM touting Gemma 4-like performance</description>
-      <category>AI &amp; Automation</category>
-      <pubDate>Mon, 07 Dec 2026 20:36:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lawmakers Reach Compromise on Farm Bill</title>
-      <link>https://civileats.com/2026/12/07/lawmakers-reach-compromise-on-farm-bill/</link>
-      <guid>https://civileats.com/2026/12/07/lawmakers-reach-compromise-on-farm-bill/</guid>
-      <description>[USDA &amp; Farm Grants] Keyword: farm bill — By Lisa Held and Rebekah Alvey &amp;bull; December 7, 2026Democrats secured a two-year delay for a controversial SNAP provision, but the 2026 Farm Bill still faces challenges to passage.Read the full article &amp;rarr;</description>
-      <category>USDA &amp; Farm Grants</category>
-      <pubDate>Mon, 07 Dec 2026 17:00:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[SAPD] Assault — 8000 FLOYD CURL (PRUE)</title>
-      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1647824</link>
-      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1647824</guid>
-      <description>[SAPD Calls for Service] Keyword: Assault — Incident #SAPD-2026-1647824 | PRUE Division | 12/7/2026 2:53:28 AM</description>
-      <category>SAPD Calls for Service</category>
-      <pubDate>12/7/2026 2:53:28 AM</pubDate>
-    </item>
-    <item>
-      <title>[SAPD] Assault In Progress — 3700 MEDICAL DR (PRUE)</title>
-      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1647835</link>
-      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1647835</guid>
-      <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1647835 | PRUE Division | 12/7/2026 3:01:29 AM</description>
-      <category>SAPD Calls for Service</category>
-      <pubDate>12/7/2026 3:01:29 AM</pubDate>
-    </item>
-    <item>
-      <title>[SAPD] Assault In Progress — 3200 W WOODLAWN AVE (WEST)</title>
-      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1647838</link>
-      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1647838</guid>
-      <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1647838 | WEST Division | 12/7/2026 3:03:44 AM</description>
-      <category>SAPD Calls for Service</category>
-      <pubDate>12/7/2026 3:03:44 AM</pubDate>
-    </item>
-    <item>
-      <title>Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader</title>
-      <link>https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb</link>
-      <guid>https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb</guid>
-      <description>[Indigenous News &amp; Tribal Sovereignty] Keyword: Indigenous — Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our daily political email, free app or daily news podcastThe Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land council $150,000 in damages over a defamatory press release.The Central Land Council chief executive, Lesley Turner, sued Price over a July 2024 media release that claimed there was a no-confidence motion against him.Sign up for Guardian Austr</description>
-      <category>Indigenous News &amp; Tribal Sovereignty</category>
-      <pubDate>Mon, 07 Dec 2026 08:02:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>African Populations Left Out of Precision Treatments for Parkinson’s Disease</title>
-      <link>https://www.ipsnews.net/2026/12/african-populations-left-out-of-precision-treatments-for-parkinsons-disease/</link>
-      <guid>https://www.ipsnews.net/2026/12/african-populations-left-out-of-precision-treatments-for-parkinsons-disease/</guid>
-      <description>[Science &amp; Research] Keyword: clinical trial — African populations are at a high risk of exclusion from new treatments for one of the world’s worst nerve conditions, Parkinson&amp;#8217;s disease, thanks to a lack of clinical trials for gene-targeted drugs on the continent, with many of the studies taking place in Europe and North America. African populations remain under-represented in Parkinson&amp;#8217;s genetic research, [&amp;#8230;]</description>
-      <category>Science &amp; Research</category>
-      <pubDate>Mon, 07 Dec 2026 08:04:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bedfordshire datacentre plan faces legal challenge over carbon emissions</title>
-      <link>https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use</link>
-      <guid>https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use</guid>
-      <description>[Climate &amp; Environment] Keyword: carbon emissions — Exclusive: Campaigners claim local council erred by failing to carry out environmental impact assessmentPlans for a major datacentre near the M1 in Bedfordshire are facing a legal challenge from campaigners who claim it could blow a large hole in Britain’s carbon dioxide budget.Consent for the Houghton Regis datacentre was granted in October and the facility is expected to be used by Amazon, one of the world’s largest providers of computing power, data storage and cloud services. But anti-datace</description>
-      <category>Climate &amp; Environment</category>
-      <pubDate>Sun, 06 Dec 2026 13:00:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>Sufferings of Bangladesh in Global Politics of Climate Change</title>
-      <link>https://www.ipsnews.net/2026/12/sufferings-of-bangladesh-in-global-politics-of-climate-change/</link>
-      <guid>https://www.ipsnews.net/2026/12/sufferings-of-bangladesh-in-global-politics-of-climate-change/</guid>
-      <description>[Open Source Software] Keyword: FOSS — Climate change is a global emergency, and the burden of responsibility for driving climate change and for suffering from its impacts are deep and are unevenly distributed. The nations which gained the advantages of long centuries of industrialisation and fossil fuel burning have a heavy historical burden for global warming. But many countries which are [&amp;#8230;]</description>
-      <category>Open Source Software</category>
-      <pubDate>Mon, 07 Dec 2026 08:33:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>[SAPD] Assault In Progress — 4600 DIETRICH RD (EAST)</title>
-      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1646456</link>
-      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1646456</guid>
-      <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1646456 | EAST Division | 12/6/2026 6:42:50 PM</description>
-      <category>SAPD Calls for Service</category>
-      <pubDate>12/6/2026 6:42:50 PM</pubDate>
     </item>
   </channel>
 </rss>
