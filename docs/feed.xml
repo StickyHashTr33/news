@@ -5,8 +5,86 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 18:46:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:27:56 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[SAPD] Assault In Progress — 100 W RECTOR DR (NORTH)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1679943</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1679943</guid>
+      <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1679943 | NORTH Division | 12/14/2026 1:31:05 AM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/14/2026 1:31:05 AM</pubDate>
+    </item>
+    <item>
+      <title>[SAPD] Burglary in Progress — 500 S ACME RD (WEST)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1679979</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1679979</guid>
+      <description>[SAPD Calls for Service] Keyword: Burglary in Progress — Incident #SAPD-2026-1679979 | WEST Division | 12/14/2026 1:41:29 AM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/14/2026 1:41:29 AM</pubDate>
+    </item>
+    <item>
+      <title>[SAPD] Assault In Progress — 1300 E HIGHLAND BLVD (EAST)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1680034</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1680034</guid>
+      <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1680034 | EAST Division | 12/14/2026 2:06:45 AM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/14/2026 2:06:45 AM</pubDate>
+    </item>
+    <item>
+      <title>Climate management practices—why financial markets practically never reward them</title>
+      <link>https://phys.org/news/2026-12-climate-financial-reward.html</link>
+      <guid>https://phys.org/news/2026-12-climate-financial-reward.html</guid>
+      <description>[Climate &amp; Environment] Keyword: global warming — Ever since the climate emergency became a reality—and even more so since the signing of the Paris Agreement in 2015—businesses have been stepping up their climate commitments: targets for reducing greenhouse gas (GHG) emissions, environmental certifications, internal carbon pricing… These initiatives aim to contribute to the global goal of mitigating global warming, but they require resources and must also be integrated into companies' financial strategies.</description>
+      <category>Climate &amp; Environment</category>
+      <pubDate>Sun, 13 Dec 2026 14:00:01 EST</pubDate>
+    </item>
+    <item>
+      <title>Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin</title>
+      <link>https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html</link>
+      <guid>https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html</guid>
+      <description>[Open Source Software] Keyword: FOSS — The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.</description>
+      <category>Open Source Software</category>
+      <pubDate>Sun, 13 Dec 2026 18:30:01 EST</pubDate>
+    </item>
+    <item>
+      <title>North Sea oil and gas drillers may be forced to fund carbon capture scheme</title>
+      <link>https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme</link>
+      <guid>https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme</guid>
+      <description>[Open Source Software] Keyword: FOSS — Ministers consider making firms pay for CO2 to be captured and stored underground to offset climate impactNorth Sea drillers may have to pay for the emissions from the fossil fuels they produce by helping to fund the government’s multibillion-pound carbon capture ambitions.Under plans being considered by ministers, oil and gas producers could be required to pay for carbon dioxide to be captured and stored underground to offset the climate impact of their operations in the North Sea. Continue rea</description>
+      <category>Open Source Software</category>
+      <pubDate>Mon, 14 Dec 2026 07:00:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>BioMedSA rolls out the red carpet to attract foreign companies. So far, it’s worked for a Belgian medical company.</title>
+      <link>https://sanantonioreport.org/san-antonio-medical-nonprofit-biomedsa-foreign-companies/</link>
+      <guid>https://sanantonioreport.org/san-antonio-medical-nonprofit-biomedsa-foreign-companies/</guid>
+      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — BioMedSA signed an MOU with the Belgian Trade Commission, part of a long-term effort to introduce foreign companies to San Antonio.BioMedSA rolls out the red carpet to attract foreign companies. So far, it&amp;#8217;s worked for a Belgian medical company. was first posted on December 13, 2026 at 2:00 pm.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infr</description>
+      <category>Texas &amp; San Antonio Local</category>
+      <pubDate>Sun, 13 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kernel prepatch 7.4-rc7</title>
+      <link>https://lwn.net/Articles/1113256/</link>
+      <guid>https://lwn.net/Articles/1113256/</guid>
+      <description>[AI &amp; Automation] Keyword: LLM — The 7.4-rc7 kernel prepatch has been
+released for testing.  Linus Torvalds is once again encouraging maintainers
+to get their pull requests together before the holidays.
+
+
+	If it didn't happen before the holidays, it sure as hell shouldn't
+	happen *during* the holidays.
+
+	In fact, just ignore that LLM noise for the season - just delete
+	it.  No need to feel guilty about ignoring it.  The machines will
+	happily repeat it endlessly later anyway, you're not missing
+	anything important.
+
+
+As of -rc7</description>
+      <category>AI &amp; Automation</category>
+      <pubDate>Sun, 13 Dec 2026 23:42:38 +0000</pubDate>
+    </item>
     <item>
       <title>[SAPD] Assault In Progress — 100 WAKE FORREST (WEST)</title>
       <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1677576</link>
@@ -764,71 +842,6 @@ The new NPS will have important functions that will significantly impact policin
 The post Trump Administration Takes Landowners to Court Over Big Bend Wall appeared first on The Texas Observer</description>
       <category>Immigration &amp; Border</category>
       <pubDate>Wed, 09 Dec 2026 20:22:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump Administration Takes Landowners to Court Over Big Bend Wall</title>
-      <link>https://insideclimatenews.org/news/09122026/trump-administration-sues-landowners-over-border-wall-access/</link>
-      <guid>https://insideclimatenews.org/news/09122026/trump-administration-sues-landowners-over-border-wall-access/</guid>
-      <description>[Immigration &amp; Border] Keyword: border wall — EL PASO, Texas—The Trump administration is seeking access to seven properties along the Rio Grande in Texas’ Big Bend region for border wall surveying, according to recent legal filings. The Department of Justice filed the first condemnation suit Thursday against Concepcion Prieto, an 88-year-old veteran, as reported by the Big Bend Sentinel. Five more suits [&amp;#8230;]</description>
-      <category>Immigration &amp; Border</category>
-      <pubDate>Wed, 09 Dec 2026 18:52:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Child among three killed in Israeli attacks on Gaza</title>
-      <link>https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss</link>
-      <guid>https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss</guid>
-      <description>[Housing &amp; Gentrification] Keyword: displacement — Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.</description>
-      <category>Housing &amp; Gentrification</category>
-      <pubDate>Wed, 09 Dec 2026 17:28:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Spurs make plans to renovate office space at city-owned building in Hemisfair</title>
-      <link>https://sanantonioreport.org/spurs-san-antonio-office-downtown-hemisfair/</link>
-      <guid>https://sanantonioreport.org/spurs-san-antonio-office-downtown-hemisfair/</guid>
-      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — The Spurs are planning to renovate the former Federal Building, turning the sixth floor into offices for Spurs Downtown District Offices.Spurs make plans to renovate office space at city-owned building in Hemisfair was first posted on December 9, 2026 at 3:06 pm.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contact me at hello@r</description>
-      <category>Texas &amp; San Antonio Local</category>
-      <pubDate>Wed, 09 Dec 2026 21:06:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>After San Antonio shooting, Hinojosa says plans are coming to rein in ICE’s role in Texas</title>
-      <link>https://sanantonioreport.org/gina-hinojosa-plans-to-rein-in-ice-role-in-texas/</link>
-      <guid>https://sanantonioreport.org/gina-hinojosa-plans-to-rein-in-ice-role-in-texas/</guid>
-      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — The incoming governor said she intends to roll out policy changes to protect Texans from &quot;reckless, dangerous, and violent ICE raids.&quot;After San Antonio shooting, Hinojosa says plans are coming to rein in ICE&amp;#8217;s role in Texas was first posted on December 9, 2026 at 3:12 pm.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contac</description>
-      <category>Texas &amp; San Antonio Local</category>
-      <pubDate>Wed, 09 Dec 2026 21:12:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Most workers say babysitting AI agents is more hassle than just doing the job</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621</link>
-      <guid>https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621</guid>
-      <description>[AI &amp; Automation] Keyword: AI agent — EY poll of 21,500 staff finds near-universal adoption, scant workflow redesign, and a consultancy keen to sell the fix</description>
-      <category>AI &amp; Automation</category>
-      <pubDate>Wed, 09 Dec 2026 17:18:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Commonwealth University’s Mansfield campus faces closure – Pennsylvania needs a plan for rural students</title>
-      <link>https://theconversation.com/commonwealth-universitys-mansfield-campus-faces-closure-pennsylvania-needs-a-plan-for-rural-students-297369</link>
-      <guid>https://theconversation.com/commonwealth-universitys-mansfield-campus-faces-closure-pennsylvania-needs-a-plan-for-rural-students-297369</guid>
-      <description>[AI &amp; Automation] Keyword: LLM — The potential Mansfield closure is due to declining enrollment and mounting financial pressures. So where will future generations of rural students in north-central Pennsylvania go to college?</description>
-      <category>AI &amp; Automation</category>
-      <pubDate>2026-12-09T13:13:31Z</pubDate>
-    </item>
-    <item>
-      <title>You’re Being Watched. Are You Okay With That?</title>
-      <link>https://www.motherjones.com/politics/2026/12/digital-surveillance-flock-cindy-cohn-tech/</link>
-      <guid>https://www.motherjones.com/politics/2026/12/digital-surveillance-flock-cindy-cohn-tech/</guid>
-      <description>[Cybersecurity] Keyword: data breach — Digital surveillance is everywhere. From apps that track our every swipe to smart speakers in our homes, our digital lives are more vulnerable than ever to data breaches and unwanted ads. But recently, the growth of Flock cameras—automated license plate readers that authorities can use to track people’s movements—has led some to ban the devices [&amp;#8230;]</description>
-      <category>Cybersecurity</category>
-      <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Texas Tops National Uninsured Rate as Immigration Fears Hinder Access to Care</title>
-      <link>https://dailyyonder.com/texas-tops-national-uninsured-rate-as-immigration-fears-hinder-access-to-care/2026/12/09/</link>
-      <guid>https://dailyyonder.com/texas-tops-national-uninsured-rate-as-immigration-fears-hinder-access-to-care/2026/12/09/</guid>
-      <description>[Cannabis, Hemp &amp; Drug Policy] Keyword: THCA — In 2025, Texas led the nation in its rate of uninsured residents, with 16.5% of the population uninsured, nearly double the national rate of 8.4%, according to a new U.S. Census Bureau data report. For families in rural Central Texas, the existing barriers to healthcare have been compounded by growing fears surrounding immigration enforcement in [&amp;#8230;]
-The post Texas Tops National Uninsured Rate as Immigration Fears Hinder Access to Care  appeared first on The Daily Yonder.</description>
-      <category>Cannabis, Hemp &amp; Drug Policy</category>
-      <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
