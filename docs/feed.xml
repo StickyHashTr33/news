@@ -5,8 +5,32 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:54:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:09:01 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Spyware maker vibe coded a zero-click exploit in WeChat</title>
+      <link>https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501</link>
+      <guid>https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501</guid>
+      <description>[AI &amp; Automation] Keyword: LLM — 'First public signal' that spyware companies are using commercial LLMs to develop attack chains</description>
+      <category>AI &amp; Automation</category>
+      <pubDate>Thu, 17 Dec 2026 22:02:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cisco inferno: 10.0-rated firewall flaw already under attack</title>
+      <link>https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544</link>
+      <guid>https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544</guid>
+      <description>[Cybersecurity] Keyword: CVE — CVE-2026-131524 allows attackers to get root and run rampant</description>
+      <category>Cybersecurity</category>
+      <pubDate>Thu, 17 Dec 2026 23:32:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why a military healthcare program is denying histotripsy, a new liver tumor treatment</title>
+      <link>https://www.npr.org/2026/12/17/nx-s1-6078612/why-a-military-healthcare-program-is-denying-histotripsy-a-new-liver-tumor-treatment</link>
+      <guid>https://www.npr.org/2026/12/17/nx-s1-6078612/why-a-military-healthcare-program-is-denying-histotripsy-a-new-liver-tumor-treatment</guid>
+      <description>[Cannabis, Hemp &amp; Drug Policy] Keyword: THCA — The FDA has approved a non-invasive procedure to liquify liver tumors with high-frequency sound waves, called histotripsy. One patient who wanted it was denied. Here's why, and what happened next.</description>
+      <category>Cannabis, Hemp &amp; Drug Policy</category>
+      <pubDate>Thu, 17 Dec 2026 18:28:53 -0500</pubDate>
+    </item>
     <item>
       <title>[SAPD] Burglary Vehicle — 600 KAYTON AVE (EAST)</title>
       <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1696604</link>
@@ -809,30 +833,6 @@ The post The Santa Ana Wildlife Refuge Is a Construction Site Now appeared first
       <description>[Indigenous News &amp; Tribal Sovereignty] Keyword: Indigenous — Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.</description>
       <category>Indigenous News &amp; Tribal Sovereignty</category>
       <pubDate>Mon, 14 Dec 2026 14:04:49 -0500</pubDate>
-    </item>
-    <item>
-      <title>Revered Indigenous leader Raoni Metuktire dies in Brazil</title>
-      <link>https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil</link>
-      <guid>https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil</guid>
-      <description>[Indigenous News &amp; Tribal Sovereignty] Keyword: Indigenous — Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous landsBrazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died.With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the Mebêngôkre Indigenous people, known to outsiders as the Kayapó. Continue reading...</description>
-      <category>Indigenous News &amp; Tribal Sovereignty</category>
-      <pubDate>Mon, 14 Dec 2026 20:12:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>Brazil: Indigenous Amazonian leader Raoni Metuktire dies</title>
-      <link>https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf</link>
-      <guid>https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf</guid>
-      <description>[Climate &amp; Environment] Keyword: deforestation — The Amazonian leader resisted deforestation and encroachment on Indigenous lands, violently at times. Environmentalists, filmmakers and pop stars like Sting were drawn to his cause. He was thought to be 94 years old.</description>
-      <category>Climate &amp; Environment</category>
-      <pubDate>2026-12-14T21:34:00Z</pubDate>
-    </item>
-    <item>
-      <title>Why Climate Models Underestimate the Risk of Extreme Weather</title>
-      <link>https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/</link>
-      <guid>https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/</guid>
-      <description>[Climate &amp; Environment] Keyword: global warming — Dangerous heatwaves, flooding and droughts will be more intense and more frequent than expected in the coming years, new research suggests.&amp;#160; A shift of regional weather patterns caused by global warming sets the stage for extremes that would not have been possible without the buildup of heat-trapping greenhouse gases in the atmosphere in recent decades, [&amp;#8230;]</description>
-      <category>Climate &amp; Environment</category>
-      <pubDate>Mon, 14 Dec 2026 20:09:53 +0000</pubDate>
     </item>
   </channel>
 </rss>
