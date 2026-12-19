@@ -5,8 +5,40 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:51:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:22:23 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[SAPD] Robbery In Progress — 8600 WATERS EDGE DR (WEST)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1703515</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1703515</guid>
+      <description>[SAPD Calls for Service] Keyword: Robbery In Progress — Incident #SAPD-2026-1703515 | WEST Division | 12/19/2026 12:54:01 AM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/19/2026 12:54:01 AM</pubDate>
+    </item>
+    <item>
+      <title>US judge bars use of Guantanamo to hold immigrants awaiting deportation</title>
+      <link>https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss</link>
+      <guid>https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss</guid>
+      <description>[Immigration &amp; Border] Keyword: immigration detention — Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules.</description>
+      <category>Immigration &amp; Border</category>
+      <pubDate>Sat, 19 Dec 2026 04:54:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Luigi Mangione sentenced to 35 years for health care CEO's killing</title>
+      <link>https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf</link>
+      <guid>https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf</guid>
+      <description>[Cannabis, Hemp &amp; Drug Policy] Keyword: THCA — Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US health care system.</description>
+      <category>Cannabis, Hemp &amp; Drug Policy</category>
+      <pubDate>2026-12-18T21:30:00Z</pubDate>
+    </item>
+    <item>
+      <title>Emotional testimony and an apology: Inside Luigi Mangione’s sentencing</title>
+      <link>https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid>https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <description>[Cannabis, Hemp &amp; Drug Policy] Keyword: THCA — Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.</description>
+      <category>Cannabis, Hemp &amp; Drug Policy</category>
+      <pubDate>Sat, 19 Dec 2026 00:16:22 GMT</pubDate>
+    </item>
     <item>
       <title>[SAPD] Assault In Progress — 4800 LORD RD (EAST)</title>
       <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1702435</link>
@@ -785,54 +817,6 @@ Students, families, and educators sprang into action to stop the displacement of
       <description>[Climate &amp; Environment] Keyword: global warming — The world is now on course to exceed 1.5°C of global warming, but new research finds that accelerating efforts to protect and restore nature and better manage working lands—including forests, farmlands and grazing areas—could significantly shorten the time spent above that critical threshold.</description>
       <category>Climate &amp; Environment</category>
       <pubDate>Wed, 16 Dec 2026 16:20:01 EST</pubDate>
-    </item>
-    <item>
-      <title>Wildfires drove a record rise in atmospheric carbon dioxide in 2024</title>
-      <link>https://phys.org/news/2026-12-wildfires-drove-atmospheric-carbon-dioxide.html</link>
-      <guid>https://phys.org/news/2026-12-wildfires-drove-atmospheric-carbon-dioxide.html</guid>
-      <description>[Open Source Software] Keyword: FOSS — A surge in wildfire emissions drove a record jump in atmospheric carbon dioxide in 2024, the hottest year on record, even as fossil fuel emissions stayed relatively flat, a new study in Science Advances said.</description>
-      <category>Open Source Software</category>
-      <pubDate>Wed, 16 Dec 2026 14:22:19 EST</pubDate>
-    </item>
-    <item>
-      <title>Taiwan discovery may be world's oldest known saltwater crocodile fossil</title>
-      <link>https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html</link>
-      <guid>https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html</guid>
-      <description>[Open Source Software] Keyword: FOSS — The saltwater crocodile (Crocodylus porosus) is the world's largest living reptile, a huge creature that can grow to more than 6 meters (20 feet) in length and weigh more than 1,000 kilograms (2,200 pounds). Despite their size, these reptiles have left surprisingly little evidence of their existence in the fossil record. But now, scientists report they have identified what could be the oldest saltwater crocodile fossil on record. And it was discovered on the island of Taiwan, where no wild croco</description>
-      <category>Open Source Software</category>
-      <pubDate>Wed, 16 Dec 2026 14:40:08 EST</pubDate>
-    </item>
-    <item>
-      <title>A Gentle Introduction to Xenomai (Sigma Star)</title>
-      <link>https://lwn.net/Articles/1114418/</link>
-      <guid>https://lwn.net/Articles/1114418/</guid>
-      <description>[Open Source Software] Keyword: Linux kernel — The Sigma Star blog is carrying an article by
-Richard Weinberger about the Xenomai realtime system.
-
-
-	Xenomai doesn't try to make Linux a realtime kernel. It tames Linux
-	instead. From an application's point of view, it still feels like
-	programming for Linux.
-
-	Xenomai places its own realtime kernel, called Cobalt, inside the
-	Linux kernel and lets it run side by side with Linux.
-
-	Both kernels share the same hardware, so somebody has to decide who
-	gets to handle an interrupt first. That's th</description>
-      <category>Open Source Software</category>
-      <pubDate>Wed, 16 Dec 2026 15:07:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tirades, Toradol, And Other Troubling Behavior:  Jim Mora’s Downfall As Told Through Public Records</title>
-      <link>https://defector.com/tirades-toradol-and-other-troubling-behavior-jim-moras-downfall-as-told-through-public-records</link>
-      <guid>https://defector.com/tirades-toradol-and-other-troubling-behavior-jim-moras-downfall-as-told-through-public-records</guid>
-      <description>[Government Accountability] Keyword: public records — The Jim Mora era at Colorado State ended almost as quickly as it began. The longtime football coach, best known for his work in the NFL and more recently at UConn, arrived at the program in late 2025 and was fired before 2026 concluded. He put up an underwhelming record of 3-9.
-
-With him went athletic director John Weber, who hired Mora and had held the AD job for more than two years. Neither man went quietly; both sued the university for breach of contract.
-
-CSU fired back last week by building</description>
-      <category>Government Accountability</category>
-      <pubDate>Wed, 16 Dec 2026 14:02:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
