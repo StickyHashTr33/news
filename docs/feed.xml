@@ -5,8 +5,24 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:02:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:51:29 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[SAPD] Burglary — 2800 W HUTCHINS PLACE (SOUTH)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1705772</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1705772</guid>
+      <description>[SAPD Calls for Service] Keyword: Burglary — Incident #SAPD-2026-1705772 | SOUTH Division | 12/19/2026 3:37:24 PM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/19/2026 3:37:24 PM</pubDate>
+    </item>
+    <item>
+      <title>‘You have to be up-front’: Data centers change PR strategy in the face of public backlash</title>
+      <link>https://sanantonioreport.org/texas-data-centers-business-pr-strategy-public-backlash-san-antonio/</link>
+      <guid>https://sanantonioreport.org/texas-data-centers-business-pr-strategy-public-backlash-san-antonio/</guid>
+      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — Will communities accept data centers if they do a better job communicating? In Texas, it could be a trillion dollar question.&amp;#8216;You have to be up-front&amp;#8217;: Data centers change PR strategy in the face of public backlash was first posted on December 19, 2026 at 2:00 pm.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contact </description>
+      <category>Texas &amp; San Antonio Local</category>
+      <pubDate>Sat, 19 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>[SAPD] Burglary Vehicle — 8800 JONES MALTSBERGER RD (NORTH)</title>
       <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1705003</link>
@@ -801,22 +817,6 @@ Students, families, and educators sprang into action to stop the displacement of
       <description>[Cybersecurity] Keyword: supply chain attack — Database outfit confident this didn’t escalate to a supply chain attack</description>
       <category>Cybersecurity</category>
       <pubDate>Thu, 17 Dec 2026 03:56:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>[SAPD] Burglary Vehicle — 100 SW MILITARY DR (SOUTH)</title>
-      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1693136</link>
-      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1693136</guid>
-      <description>[SAPD Calls for Service] Keyword: Burglary Vehicle — Incident #SAPD-2026-1693136 | SOUTH Division | 12/16/2026 7:59:52 PM</description>
-      <category>SAPD Calls for Service</category>
-      <pubDate>12/16/2026 7:59:52 PM</pubDate>
-    </item>
-    <item>
-      <title>AI could increase global emissions by 11% by 2040, study finds</title>
-      <link>https://phys.org/news/2026-12-ai-global-emissions.html</link>
-      <guid>https://phys.org/news/2026-12-ai-global-emissions.html</guid>
-      <description>[Climate &amp; Environment] Keyword: climate change — Artificial intelligence could increase cumulative global carbon dioxide emissions by 11% by 2040 or help reduce them by 1.4%, depending on how the technology develops and the policies that guide it, according to new research published in Nature Climate Change co-authored by Dr. Hamish Beath, Professor Joeri Rogelj and Dr. Robin Lamboll, from Imperial College London's Center for Environmental Policy (CEP).</description>
-      <category>Climate &amp; Environment</category>
-      <pubDate>Wed, 16 Dec 2026 17:20:01 EST</pubDate>
     </item>
   </channel>
 </rss>
