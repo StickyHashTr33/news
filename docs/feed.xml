@@ -5,8 +5,32 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:51:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:32:21 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants</title>
+      <link>https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research</link>
+      <guid>https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research</guid>
+      <description>[Indigenous News &amp; Tribal Sovereignty] Keyword: Indigenous — The Indigenous minority has condemned researchers for publishing traditional knowledge without consentAn academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent.The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of m</description>
+      <category>Indigenous News &amp; Tribal Sovereignty</category>
+      <pubDate>Sun, 20 Dec 2026 06:00:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>Belgian students protest police brutality and tuition fees</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss</link>
+      <guid>https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss</guid>
+      <description>[Police &amp; Criminal Justice] Keyword: police brutality — Belgian students protest police brutality and tuition fees</description>
+      <category>Police &amp; Criminal Justice</category>
+      <pubDate>Sun, 20 Dec 2026 09:20:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Analysts are pessimistic about local housing market in 2027 as affordability concerns and ‘revenge of the Frost Belt’ take hold</title>
+      <link>https://sanantonioreport.org/analysts-pessimistic-san-antonio-housing-market-2027-frost-belt/</link>
+      <guid>https://sanantonioreport.org/analysts-pessimistic-san-antonio-housing-market-2027-frost-belt/</guid>
+      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — In 2026, the housing market was expected to rebalance after COVID — but a slowdown in fall is expected to continue in the new year. Analysts are pessimistic about local housing market in 2027 as affordability concerns and &amp;#8216;revenge of the Frost Belt&amp;#8217; take hold was first posted on December 20, 2026 at 5:00 am.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guil</description>
+      <category>Texas &amp; San Antonio Local</category>
+      <pubDate>Sun, 20 Dec 2026 11:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>[SAPD] Assault In Progress — 100-199 KINGS CT (DOWNTOWN)</title>
       <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1707558</link>
@@ -793,30 +817,6 @@ Students, families, and educators sprang into action to stop the displacement of
       <description>[AI &amp; Automation] Keyword: AI agent — Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technologyHSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”.The leading British bank, which has 41 million global customers, said banking needed a “safe route” for agents before it fully embraced the technology and let customers connect a third party’s AI tools to their accounts. Continue reading...</description>
       <category>AI &amp; Automation</category>
       <pubDate>Thu, 17 Dec 2026 13:33:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>A company has been hacked and my data has been stolen - what should I do?</title>
-      <link>https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid>https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <description>[Cybersecurity] Keyword: data breach — As more firms fall victim to data breaches, here's what you can do to protect yourself.</description>
-      <category>Cybersecurity</category>
-      <pubDate>Thu, 17 Dec 2026 10:07:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>How we tested California's data deletion request tool to see how data brokers responded</title>
-      <link>https://themarkup.org/show-your-work/2026/12/17/how-we-tested-californias-data-deletion-request-tool-to-see-how-data-brokers-responded</link>
-      <guid>https://themarkup.org/show-your-work/2026/12/17/how-we-tested-californias-data-deletion-request-tool-to-see-how-data-brokers-responded</guid>
-      <description>[Digital Rights &amp; Privacy] Keyword: data broker — CalMatters led a group of volunteers in an effort to test the state's data deletion request tool and gauge how data brokers responded. We found that not all data brokers took action with those requests.</description>
-      <category>Digital Rights &amp; Privacy</category>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Dozens of data brokers broke California’s privacy law</title>
-      <link>https://themarkup.org/privacy/2026/12/17/dozens-of-data-brokers-broke-californias-privacy-law</link>
-      <guid>https://themarkup.org/privacy/2026/12/17/dozens-of-data-brokers-broke-californias-privacy-law</guid>
-      <description>[Digital Rights &amp; Privacy] Keyword: data broker — You told data brokers to delete your personal information. We found out which ones complied.</description>
-      <category>Digital Rights &amp; Privacy</category>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
