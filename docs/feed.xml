@@ -5,8 +5,32 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:23:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:51:51 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[SAPD] Assault In Progress — 100-199 KINGS CT (DOWNTOWN)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1707558</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1707558</guid>
+      <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1707558 | DOWNTOWN Division | 12/19/2026 11:35:27 PM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/19/2026 11:35:27 PM</pubDate>
+    </item>
+    <item>
+      <title>[SAPD] Assault — TERRA OAK / SHAENFIELD RD (PRUE)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1707580</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1707580</guid>
+      <description>[SAPD Calls for Service] Keyword: Assault — Incident #SAPD-2026-1707580 | PRUE Division | 12/19/2026 11:39:50 PM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/19/2026 11:39:50 PM</pubDate>
+    </item>
+    <item>
+      <title>Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor</title>
+      <link>https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse</link>
+      <guid>https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse</guid>
+      <description>[Cybersecurity] Keyword: data breach — With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breachesReader callout: tell us your experience with the Woolworths online outage and other cyber-attacksAs December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an adv</description>
+      <category>Cybersecurity</category>
+      <pubDate>Sun, 20 Dec 2026 02:27:23 GMT</pubDate>
+    </item>
     <item>
       <title>[SAPD] Assault In Progress — 900 SADDLEBROOK DR (WEST)</title>
       <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1706417</link>
@@ -793,30 +817,6 @@ Students, families, and educators sprang into action to stop the displacement of
       <description>[Digital Rights &amp; Privacy] Keyword: data broker — You told data brokers to delete your personal information. We found out which ones complied.</description>
       <category>Digital Rights &amp; Privacy</category>
       <pubDate>Thu, 17 Dec 2026 08:00:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>[SAPD] Robbery In Progress — 1000 CASTROVILLE RD (WEST)</title>
-      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1694211</link>
-      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1694211</guid>
-      <description>[SAPD Calls for Service] Keyword: Robbery In Progress — Incident #SAPD-2026-1694211 | WEST Division | 12/17/2026 2:49:29 AM</description>
-      <category>SAPD Calls for Service</category>
-      <pubDate>12/17/2026 2:49:29 AM</pubDate>
-    </item>
-    <item>
-      <title>How an Herbalist Is Reclaiming Plant Wisdom</title>
-      <link>https://civileats.com/2026/12/17/our-healing-begins-in-our-own-kitchen/</link>
-      <guid>https://civileats.com/2026/12/17/our-healing-begins-in-our-own-kitchen/</guid>
-      <description>[Indigenous News &amp; Tribal Sovereignty] Keyword: Indigenous — By Felicia Cocotzin Ruiz &amp;bull; December 17, 2026For Indigenous herbalist Felicia Cocotzin Ruiz, plant medicines is available to us all.Read the full article &amp;rarr;</description>
-      <category>Indigenous News &amp; Tribal Sovereignty</category>
-      <pubDate>Thu, 17 Dec 2026 09:00:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>What's killing Pacific Northwest's tree of life? Discovery helps explain the decline of yellow cedar</title>
-      <link>https://phys.org/news/2026-12-pacific-northwest-tree-life-discovery.html</link>
-      <guid>https://phys.org/news/2026-12-pacific-northwest-tree-life-discovery.html</guid>
-      <description>[Climate &amp; Environment] Keyword: climate change — Indigenous people in the Pacific Northwest call it the Tree of Life. Economically, the yellow cedar is one of Canada's most prized lumber commodities, and for decades researchers have watched its decline without understanding why reduced snowpack caused by climate change was killing off this species of tree.</description>
-      <category>Climate &amp; Environment</category>
-      <pubDate>Wed, 16 Dec 2026 22:50:02 EST</pubDate>
     </item>
   </channel>
 </rss>
