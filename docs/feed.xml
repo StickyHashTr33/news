@@ -5,8 +5,24 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:51:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:23:27 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[SAPD] Assault In Progress — 900 SADDLEBROOK DR (WEST)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1706417</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1706417</guid>
+      <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1706417 | WEST Division | 12/19/2026 6:13:24 PM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/19/2026 6:13:24 PM</pubDate>
+    </item>
+    <item>
+      <title>San Antonio, Bexar County urge residents to protect animals from New World screwworm</title>
+      <link>https://sanantonioreport.org/san-antonio-bexar-county-urge-residents-to-protect-animals-from-new-world-screwworm/</link>
+      <guid>https://sanantonioreport.org/san-antonio-bexar-county-urge-residents-to-protect-animals-from-new-world-screwworm/</guid>
+      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — Officials urge residents to take precautions following two confirmed infestations of New World screwworm in Bexar County.San Antonio, Bexar County urge residents to protect animals from New World screwworm was first posted on December 19, 2026 at 4:00 pm.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contact me at hello@rivardrep</description>
+      <category>Texas &amp; San Antonio Local</category>
+      <pubDate>Sat, 19 Dec 2026 22:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>[SAPD] Burglary — 2800 W HUTCHINS PLACE (SOUTH)</title>
       <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1705772</link>
@@ -801,22 +817,6 @@ Students, families, and educators sprang into action to stop the displacement of
       <description>[Climate &amp; Environment] Keyword: climate change — Indigenous people in the Pacific Northwest call it the Tree of Life. Economically, the yellow cedar is one of Canada's most prized lumber commodities, and for decades researchers have watched its decline without understanding why reduced snowpack caused by climate change was killing off this species of tree.</description>
       <category>Climate &amp; Environment</category>
       <pubDate>Wed, 16 Dec 2026 22:50:02 EST</pubDate>
-    </item>
-    <item>
-      <title>What is ‘AI for All’, South Korea’s free alternative to ChatGPT?</title>
-      <link>https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss</link>
-      <guid>https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss</guid>
-      <description>[AI &amp; Automation] Keyword: AI agent — South Korea is offering its entire population free AI agents that can make calls, book train tickets and more.</description>
-      <category>AI &amp; Automation</category>
-      <pubDate>Thu, 17 Dec 2026 04:29:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Redis recovering after attackers creamed creds, boosted backups</title>
-      <link>https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186</link>
-      <guid>https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186</guid>
-      <description>[Cybersecurity] Keyword: supply chain attack — Database outfit confident this didn’t escalate to a supply chain attack</description>
-      <category>Cybersecurity</category>
-      <pubDate>Thu, 17 Dec 2026 03:56:04 +0000</pubDate>
     </item>
   </channel>
 </rss>
