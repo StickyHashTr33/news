@@ -5,8 +5,33 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:00:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:54:41 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>New York governor extends moratorium on datacenters until end of 2027</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters</link>
+      <guid>https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters</guid>
+      <description>[Climate &amp; Environment] Keyword: renewable energy — Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enoughNew York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027.In July, Hochul issued an executive order banning certain datacenters for a year. In addition to extending that timeline, the new bill adds a provision requiring that datacenters utilize 70% renewable energy by 2040. It also limits tax incentives and requ</description>
+      <category>Climate &amp; Environment</category>
+      <pubDate>Fri, 25 Dec 2026 20:12:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>Fossils reveal a tiny hoofed mammal that roamed India millions of years ago</title>
+      <link>https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html</link>
+      <guid>https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html</guid>
+      <description>[Open Source Software] Keyword: FOSS — Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.</description>
+      <category>Open Source Software</category>
+      <pubDate>Fri, 25 Dec 2026 15:20:01 EST</pubDate>
+    </item>
+    <item>
+      <title>Meeting the Moment: A Global Fight for a Free Internet</title>
+      <link>https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet</link>
+      <guid>https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet</guid>
+      <description>[Digital Rights &amp; Privacy] Keyword: digital rights — The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blogger in Riyadh, or a queer artist in Accra, whoever controls what you can say, see, and share shapes how freely you can live online.  
+Few issues have dominated this year’s digital rights agenda quite like age verification. In Australia, we supported legal action challenging last ye</description>
+      <category>Digital Rights &amp; Privacy</category>
+      <pubDate>Fri, 25 Dec 2026 17:01:59 +0000</pubDate>
+    </item>
     <item>
       <title>[SAPD] Assault In Progress — 1400 HEDGES ST (EAST)</title>
       <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1733533</link>
@@ -805,30 +830,6 @@ were adde</description>
       <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — Public schools plan to advocate for more funding, STAAR reform, money for safety measures and more restrictions around vouchers. Here&amp;#8217;s what San Antonio&amp;#8217;s public schools plan to ask for in the upcoming state legislative session was first posted on December 22, 2026 at 5:00 am.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Pl</description>
       <category>Texas &amp; San Antonio Local</category>
       <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Open source is a big advantage for vuln detection, PostgreSQL core team member says</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930</link>
-      <guid>https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930</guid>
-      <description>[AI &amp; Automation] Keyword: LLM — The 'more eyes on the code' idea is amplified with LLMs</description>
-      <category>AI &amp; Automation</category>
-      <pubDate>Tue, 22 Dec 2026 10:34:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder</title>
-      <link>https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder</link>
-      <guid>https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder</guid>
-      <description>[AI &amp; Automation] Keyword: AI agent — AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.</description>
-      <category>AI &amp; Automation</category>
-      <pubDate>Tue, 22 Dec 2026 06:00:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>New tissue culture method sheds light on how trees make wood</title>
-      <link>https://phys.org/news/2026-12-tissue-culture-method-trees-wood.html</link>
-      <guid>https://phys.org/news/2026-12-tissue-culture-method-trees-wood.html</guid>
-      <description>[Open Source Software] Keyword: FOSS — Ginkgo trees have long been considered unique for being the last surviving members of a lineage older than flowering plants. But now, researchers from Japan have shown that these living fossils build their water-transporting system using genetic programming similar to that of flowering plants.</description>
-      <category>Open Source Software</category>
-      <pubDate>Mon, 21 Dec 2026 19:40:04 EST</pubDate>
     </item>
   </channel>
 </rss>
