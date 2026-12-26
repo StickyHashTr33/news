@@ -5,8 +5,16 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:54:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:00:23 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[SAPD] Assault In Progress — 4800 GOLDFIELD DR (EAST)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1734877</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1734877</guid>
+      <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1734877 | EAST Division | 12/25/2026 7:39:47 PM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/25/2026 7:39:47 PM</pubDate>
+    </item>
     <item>
       <title>New York governor extends moratorium on datacenters until end of 2027</title>
       <link>https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters</link>
@@ -822,14 +830,6 @@ were adde</description>
       <description>[Housing &amp; Gentrification] Keyword: displacement — Residents fear mass displacement as soldiers seize homes.</description>
       <category>Housing &amp; Gentrification</category>
       <pubDate>Tue, 22 Dec 2026 12:12:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Here’s what San Antonio’s public schools plan to ask for in the upcoming state legislative session</title>
-      <link>https://sanantonioreport.org/san-antonio-school-legislative-agendas-under-a-blue-texas/</link>
-      <guid>https://sanantonioreport.org/san-antonio-school-legislative-agendas-under-a-blue-texas/</guid>
-      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — Public schools plan to advocate for more funding, STAAR reform, money for safety measures and more restrictions around vouchers. Here&amp;#8217;s what San Antonio&amp;#8217;s public schools plan to ask for in the upcoming state legislative session was first posted on December 22, 2026 at 5:00 am.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Pl</description>
-      <category>Texas &amp; San Antonio Local</category>
-      <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
