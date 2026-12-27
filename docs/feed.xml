@@ -5,8 +5,16 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:18:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:50:23 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Texas clears backlog of untested rape kits, Gov. Greg Abbott announces</title>
+      <link>https://sanantonioreport.org/texas-clears-backlog-of-untested-rape-kits-gov-greg-abbott-announces/</link>
+      <guid>https://sanantonioreport.org/texas-clears-backlog-of-untested-rape-kits-gov-greg-abbott-announces/</guid>
+      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — Texas joins a small list of states that have cleared their backlog of untested sexual assault kits, according to a national advocacy group.Texas clears backlog of untested rape kits, Gov. Greg Abbott announces was first posted on December 27, 2026 at 2:00 pm.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contact me at hello@rivar</description>
+      <category>Texas &amp; San Antonio Local</category>
+      <pubDate>Sun, 27 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>[SAPD] Assault In Progress — 8400 DATA POINT DR (PRUE)</title>
       <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1741073</link>
@@ -805,24 +813,6 @@ Few issues have dominated this year’s digital rights agenda quite like age ver
       <description>[AI &amp; Automation] Keyword: AI agent — The Bank of Canada, the Canadian equivalent of our Fed, is telling people to stock cash at home in case AI brings down their banking system. Several European countries are recommending the same.Over the weekend, the engineers at OpenAI freaked out and shut down an AI model after a “team” of AI “agents” — assigned to the dull work of optimizing computer chips — wandered off to write poetry, created and trained a smaller and less intelligent AI agent they called their “daughter,” and built a virtu</description>
       <category>AI &amp; Automation</category>
       <pubDate>Wed, 23 Dec 2026 11:00:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Larson: How does your timezone affect CVE dwell times?</title>
-      <link>https://lwn.net/Articles/1116171/</link>
-      <guid>https://lwn.net/Articles/1116171/</guid>
-      <description>[Cybersecurity] Keyword: CVE — Seth Larson, security developer-in-residence for the Python Software
-Foundation, has written an interesting
-blog post looking at the &quot;dwell times&quot; for vulnerabilities&amp;mdash;the time
-between the publication of a CVE and the start of the next work period in a time
-zone.
-
-
-Don't publish vulnerabilities on Friday or Saturday, they represent
-the highest discrepancy between timezones. Especially not Friday: some regions
-will get time to work before the weekend, and other timezones will have already
-st</description>
-      <category>Cybersecurity</category>
-      <pubDate>Wed, 23 Dec 2026 14:37:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
