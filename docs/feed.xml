@@ -5,8 +5,32 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:20:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:58:52 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[SAPD] Assault In Progress — 1500 ESCALON AVE (SOUTH)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1739071</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1739071</guid>
+      <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1739071 | SOUTH Division | 12/26/2026 9:41:33 PM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/26/2026 9:41:33 PM</pubDate>
+    </item>
+    <item>
+      <title>[SAPD] Assault In Progress — 6800 WURZBACH RD (PRUE)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1739084</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1739084</guid>
+      <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1739084 | PRUE Division | 12/26/2026 9:44:40 PM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/26/2026 9:44:40 PM</pubDate>
+    </item>
+    <item>
+      <title>Private Equity Is Buying Up Opioid Treatment Clinics</title>
+      <link>https://truthout.org/articles/private-equity-is-buying-up-opioid-treatment-clinics/</link>
+      <guid>https://truthout.org/articles/private-equity-is-buying-up-opioid-treatment-clinics/</guid>
+      <description>[Opioid Treatment &amp; Methadone] Keyword: opioid treatment — Captive demand is exactly the sort of investment private equity wants. Patients are struggling to access care they need.</description>
+      <category>Opioid Treatment &amp; Methadone</category>
+      <pubDate>Sun, 27 Dec 2026 01:18:18 +0000</pubDate>
+    </item>
     <item>
       <title>[SAPD] Shooting — 1600 DROUGHT WAY (CENTRAL)</title>
       <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1738163</link>
@@ -799,30 +823,6 @@ st</description>
       <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — A cold front will move through South Central Texas tonight, bringing gusty winds and sharply colder temperatures before a widespread freeze.Cold front to bring Christmas freeze to San Antonio and the Hill Country was first posted on December 22, 2026 at 4:57 pm.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contact me at hello@ri</description>
       <category>Texas &amp; San Antonio Local</category>
       <pubDate>Tue, 22 Dec 2026 22:57:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>U.S. Sen. John Cornyn chooses Trinity University to house his official archives</title>
-      <link>https://sanantonioreport.org/john-cornyn-san-antonio-trinity-university-texas-archives/</link>
-      <guid>https://sanantonioreport.org/john-cornyn-san-antonio-trinity-university-texas-archives/</guid>
-      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — The is Trinity University's largest archival acquisition of its kind, which will be housed at the Elizabeth Huth Coates Library.U.S. Sen. John Cornyn chooses Trinity University to house his official archives was first posted on December 22, 2026 at 5:11 pm.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contact me at hello@rivardr</description>
-      <category>Texas &amp; San Antonio Local</category>
-      <pubDate>Tue, 22 Dec 2026 23:11:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Language and toolmaking may share a common evolutionary origin in the brain</title>
-      <link>https://phys.org/news/2026-12-language-toolmaking-common-evolutionary-brain.html</link>
-      <guid>https://phys.org/news/2026-12-language-toolmaking-common-evolutionary-brain.html</guid>
-      <description>[AI &amp; Automation] Keyword: LLM — For decades, scientists have debated whether two hallmarks of human cognitive evolution—language and complex toolmaking—evolved together or separately in the brain.</description>
-      <category>AI &amp; Automation</category>
-      <pubDate>Tue, 22 Dec 2026 17:50:01 EST</pubDate>
-    </item>
-    <item>
-      <title>EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional</title>
-      <link>https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and</link>
-      <guid>https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and</guid>
-      <description>[Cannabis, Hemp &amp; Drug Policy] Keyword: THCA — In a world where access to abortion is under attack, the internet has become one of the last places many people can turn for safe, accurate information about reproductive healthcare. This month, EFF joined the Digital Defense Fund (DDF) in filing a friend-of-the-court brief to protect that information lifeline. The brief, submitted to the U.S. Court of Appeals for the Eighth Circuit in Mayday Health v. Rhoden, argues that enforcing a South Dakota law against “advertising” information about abort</description>
-      <category>Cannabis, Hemp &amp; Drug Policy</category>
-      <pubDate>Tue, 22 Dec 2026 22:04:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
