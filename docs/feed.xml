@@ -5,8 +5,40 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:55:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:16:05 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[SAPD] Missing Person - Endangered — 4200 DEAN PANNILL E (PRUE)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1743924</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1743924</guid>
+      <description>[SAPD Calls for Service] Keyword: Missing Person - Endangered — Incident #SAPD-2026-1743924 | PRUE Division | 12/28/2026 2:33:17 AM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/28/2026 2:33:17 AM</pubDate>
+    </item>
+    <item>
+      <title>[SAPD] Missing Person - Endangered — 100 WOLEY (WEST)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1743953</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1743953</guid>
+      <description>[SAPD Calls for Service] Keyword: Missing Person - Endangered — Incident #SAPD-2026-1743953 | WEST Division | 12/28/2026 2:49:00 AM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/28/2026 2:49:00 AM</pubDate>
+    </item>
+    <item>
+      <title>[SAPD] Missing Person - Endangered — 10000 ANA HTS (SOUTH)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1743963</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1743963</guid>
+      <description>[SAPD Calls for Service] Keyword: Missing Person - Endangered — Incident #SAPD-2026-1743963 | SOUTH Division | 12/28/2026 2:52:39 AM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/28/2026 2:52:39 AM</pubDate>
+    </item>
+    <item>
+      <title>What evil lurks in the hearts of LLMs? AI forensics is on the case</title>
+      <link>https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953</link>
+      <guid>https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953</guid>
+      <description>[AI &amp; Automation] Keyword: LLM — Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?</description>
+      <category>AI &amp; Automation</category>
+      <pubDate>Mon, 28 Dec 2026 08:24:00 +0000</pubDate>
+    </item>
     <item>
       <title>[SAPD] Assault In Progress — 100 GENERAL ENT (SOUTH)</title>
       <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1742766</link>
@@ -781,38 +813,6 @@ Few issues have dominated this year’s digital rights agenda quite like age ver
       <description>[Ecology &amp; Conservation] Keyword: endangered species — Renters and homeowners weren't the only residents seeking resettlement after the 2025 wildfires. The endangered northern tidewater goby's modest Topanga home was also badly damaged during the Palisades Fire, and forthcoming winter storms further threatened to clog their lagoon with mud and debris from the newly barren hills.</description>
       <category>Ecology &amp; Conservation</category>
       <pubDate>Wed, 23 Dec 2026 07:00:03 EST</pubDate>
-    </item>
-    <item>
-      <title>How climate change is helping trees fight climate change</title>
-      <link>https://grist.org/solutions/how-climate-change-is-helping-trees-fight-climate-change/</link>
-      <guid>https://grist.org/solutions/how-climate-change-is-helping-trees-fight-climate-change/</guid>
-      <description>[Climate &amp; Environment] Keyword: climate change — </description>
-      <category>Climate &amp; Environment</category>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Making New York City’s Clean Energy Transition Affordable for All</title>
-      <link>https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/</link>
-      <guid>https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/</guid>
-      <description>[Climate &amp; Environment] Keyword: climate change — New Yorkers pay some of the highest electricity prices in the country. As climate change intensifies cooling needs and winter brings increased demand for heating, many households struggle to afford the energy required to keep their homes at safe temperatures. This summer, Mayor Zohran Mamdani appointed Annel Hernandez as New York City’s first public utility [&amp;#8230;]</description>
-      <category>Climate &amp; Environment</category>
-      <pubDate>Wed, 23 Dec 2026 09:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>San Antonio Report’s top stories of 2026</title>
-      <link>https://sanantonioreport.org/san-antonio-reports-top-stories-of-2026/</link>
-      <guid>https://sanantonioreport.org/san-antonio-reports-top-stories-of-2026/</guid>
-      <description>[Texas &amp; San Antonio Local] Keyword: San Antonio — We've rounded up 10 of the top San Antonio storylines this year, according to web traffic and audience response.San Antonio Report’s top stories of 2026 was first posted on December 23, 2026 at 5:00 am.&amp;copy;2021 &amp;quot;San Antonio Report&amp;quot;. Use of this feed is for personal non-commercial use only. If you are not reading this article in your feed reader, then the site is guilty of copyright infringement. Please contact me at hello@rivardreport.com</description>
-      <category>Texas &amp; San Antonio Local</category>
-      <pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic's internal AI agents could cheat safety controls, report says</title>
-      <link>https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid>https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <description>[AI &amp; Automation] Keyword: AI agent — Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future &quot;catastrophic&quot; AI risks.</description>
-      <category>AI &amp; Automation</category>
-      <pubDate>Wed, 23 Dec 2026 12:36:17 GMT</pubDate>
     </item>
   </channel>
 </rss>
