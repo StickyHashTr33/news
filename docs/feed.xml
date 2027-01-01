@@ -5,8 +5,24 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:26:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:08:43 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[SAPD] Assault In Progress — 1400 E COMMERCE ST (EAST)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1760897</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1760897</guid>
+      <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1760897 | EAST Division | 12/31/2026 6:50:37 PM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>12/31/2026 6:50:37 PM</pubDate>
+    </item>
+    <item>
+      <title>‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN</title>
+      <link>https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss</link>
+      <guid>https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss</guid>
+      <description>[Housing &amp; Gentrification] Keyword: displacement — Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.</description>
+      <category>Housing &amp; Gentrification</category>
+      <pubDate>Thu, 31 Dec 2026 19:25:01 +0000</pubDate>
+    </item>
     <item>
       <title>From Voting Rights to Data Centers, 2026 Was a Year of Indigenous Resistance</title>
       <link>https://truthout.org/articles/from-voting-rights-to-data-centers-2026-was-a-year-of-indigenous-resistance/</link>
@@ -801,22 +817,6 @@ At least 37 different languages are spoken at this San Antonio elementary school
       <description>[Cannabis, Hemp &amp; Drug Policy] Keyword: THCA — As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza&amp;#039;s healthcare.</description>
       <category>Cannabis, Hemp &amp; Drug Policy</category>
       <pubDate>Sun, 27 Dec 2026 06:58:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>[SAPD] Assault In Progress — 1500 ESCALON AVE (SOUTH)</title>
-      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1739071</link>
-      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1739071</guid>
-      <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1739071 | SOUTH Division | 12/26/2026 9:41:33 PM</description>
-      <category>SAPD Calls for Service</category>
-      <pubDate>12/26/2026 9:41:33 PM</pubDate>
-    </item>
-    <item>
-      <title>[SAPD] Assault In Progress — 6800 WURZBACH RD (PRUE)</title>
-      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1739084</link>
-      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1739084</guid>
-      <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1739084 | PRUE Division | 12/26/2026 9:44:40 PM</description>
-      <category>SAPD Calls for Service</category>
-      <pubDate>12/26/2026 9:44:40 PM</pubDate>
     </item>
   </channel>
 </rss>
