@@ -5,8 +5,16 @@
     <link>https://StickyHashTr33.github.io/news-keyword-monitor</link>
     <description>Keyword-monitored news feed</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:11:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:38:15 +0000</lastBuildDate>
     <atom:link href="https://StickyHashTr33.github.io/news-keyword-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[SAPD] Shooting In Progress — 16600 OLD STABLE RD (NORTH)</title>
+      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2027-0005468</link>
+      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2027-0005468</guid>
+      <description>[SAPD Calls for Service] Keyword: Shooting In Progress — Incident #SAPD-2027-0005468 | NORTH Division | 1/1/2027 10:22:46 PM</description>
+      <category>SAPD Calls for Service</category>
+      <pubDate>1/1/2027 10:22:46 PM</pubDate>
+    </item>
     <item>
       <title>[SAPD] Burglary — 8000 MILITARY DR W (WEST)</title>
       <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2027-0004168</link>
@@ -810,14 +818,6 @@ At least 37 different languages are spoken at this San Antonio elementary school
       <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1742766 | SOUTH Division | 12/27/2026 7:37:54 PM</description>
       <category>SAPD Calls for Service</category>
       <pubDate>12/27/2026 7:37:54 PM</pubDate>
-    </item>
-    <item>
-      <title>[SAPD] Assault In Progress — 1100 ALEXANDER HAMILTON (WEST)</title>
-      <link>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1742777</link>
-      <guid>https://webapp3.sanantonio.gov/policecalls/Calls.aspx#SAPD-2026-1742777</guid>
-      <description>[SAPD Calls for Service] Keyword: Assault In Progress — Incident #SAPD-2026-1742777 | WEST Division | 12/27/2026 7:41:25 PM</description>
-      <category>SAPD Calls for Service</category>
-      <pubDate>12/27/2026 7:41:25 PM</pubDate>
     </item>
   </channel>
 </rss>
